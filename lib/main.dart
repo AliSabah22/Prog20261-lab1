@@ -101,14 +101,15 @@ class _MyHomePageState extends State<MyHomePage> {
 
           // BUTTON AT THE BOTTOM
           Positioned(
-            bottom: 30,
+            
+            bottom: 20,
             left: 0,
             right: 0,
             child: Center(
               child: ElevatedButton(
                 onPressed: toggleTimer,
-                child: Text(
-                  isRunning ? 'Stop Timer' : 'Start Timer',
+                child: Icon( isRunning ? Icons.stop_circle : Icons.play_circle,
+                size: 50,
                 ),
               ),
             ),
